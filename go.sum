@@ -1,7 +1,7 @@
 github.com/AthenZ/athenz v1.12.54 h1:p8c4mkLqyH9zFpPBG39ER4ebv0Yi2EwJNXhdpdgBmO4=
 github.com/AthenZ/athenz v1.12.54/go.mod h1:GnbdlA7jKg3a1H60XXFAZNekNapVqg7WfwqZZyUxb/0=
-github.com/AthenZ/athenz-authorizer/v5 v5.8.7-0.20261221031942-4fc1b7a5cb59 h1:pUT55548MdmlupVmWEnWendFIE5Act2buln+49p05vk=
-github.com/AthenZ/athenz-authorizer/v5 v5.8.7-0.20261221031942-4fc1b7a5cb59/go.mod h1:W5WK8cHsdob7Vsn/O5T+KWlETwodS8KCDr9/x5B6N38=
+github.com/AthenZ/athenz-authorizer/v5 v5.8.7-0.20261221043318-f4a41f6dc0e0 h1:qkNI8KpMIRyd2kSTa6F2nTx9i8Pj8nVQBAU/UBkk4Ws=
+github.com/AthenZ/athenz-authorizer/v5 v5.8.7-0.20261221043318-f4a41f6dc0e0/go.mod h1:8BW3N9aLFHOfHxzJlSZ+V8QkEZkEQ8KrexeTz7F17/I=
 github.com/ardielle/ardielle-go v1.5.2 h1:TilHTpHIQJ27R1Tl/iITBzMwiUGSlVfiVhwDNGM3Zj4=
 github.com/ardielle/ardielle-go v1.5.2/go.mod h1:I4hy1n795cUhaVt/ojz83SNVCYIGsAFAONtv2Dr7HUI=
 github.com/beorn7/perks v1.0.1 h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=
